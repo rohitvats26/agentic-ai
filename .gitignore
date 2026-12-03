@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+node_modules/
+data/bookings.runtime.json
+task2_n8n_incident_response/tests/
+task2_n8n_incident_response/code/
+task2_n8n_incident_response/build_workflow.py

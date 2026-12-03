@@ -1,0 +1,54 @@
+{
+  "_comment": "Mock data for the fictional Sunrise Hostel. Seed file: the MCP server copies it to a working file on first start, so demos never edit this file. All dates are written relative to seed_anchor_date; the working copy is shifted so that day becomes the current date.",
+  "seed_anchor_date": "2026-11-20",
+  "guests": [
+    {
+      "guest_id": "G-1001",
+      "name": "Aarav Sharma",
+      "room": "305",
+      "check_in_date": "2026-11-18",
+      "checkout_date": "2026-11-22",
+      "status": "checked-in"
+    },
+    {
+      "guest_id": "G-1002",
+      "name": "Meera Iyer",
+      "room": "204",
+      "check_in_date": "2026-11-17",
+      "checkout_date": "2026-11-21",
+      "status": "checked-in"
+    },
+    {
+      "guest_id": "G-1003",
+      "name": "Liam O'Connor",
+      "room": "112",
+      "check_in_date": "2026-11-20",
+      "checkout_date": "2026-11-23",
+      "status": "booked"
+    },
+    {
+      "guest_id": "G-1004",
+      "name": "Sofia Rossi",
+      "room": "410",
+      "check_in_date": "2026-11-28",
+      "checkout_date": "2026-12-01",
+      "status": "booked"
+    },
+    {
+      "guest_id": "G-1005",
+      "name": "Kenji Tanaka",
+      "room": "207",
+      "check_in_date": "2026-11-12",
+      "checkout_date": "2026-11-16",
+      "status": "checked-out"
+    },
+    {
+      "guest_id": "G-1006",
+      "name": "Priya Nair",
+      "room": "118",
+      "check_in_date": "2026-11-19",
+      "checkout_date": "2026-11-20",
+      "status": "checked-in"
+    }
+  ]
+}
