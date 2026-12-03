@@ -16,18 +16,15 @@ nagp-agentic-ai-assignment/
 │   ├── guests.json                    Task 1 mock data (6 guests, pristine; the app never edits it)
 │   ├── team_directory.csv             Task 2 Team Directory sample data (for the Google Sheet)
 │   └── bookings.runtime.json          Task 1 working copy, created at run time (git-ignored)
-├── task1_hostel_concierge/            Task 1 code
+├── task1_hostel_concierge/            
 │   ├── app.py                         Streamlit UI
 │   ├── concierge/                     agent, MCP client, middleware (approval, step limit), providers, UI components
 │   ├── hostel_mcp/                    MCP server (the two tools) and its data repository
 │   ├── hostel_core/                   shared rules (booking state machine), identity, data paths
 │   ├── scripts/run_reference_prompts.py   prints the R1 to R4 trace
 │   ├── tests/  .env.example  pyproject.toml  uv.lock
-├── task2_n8n_incident_response/       Task 2 code
+├── task2_n8n_incident_response/       
 │   ├── workflow/shopnow_incident_response.json   the n8n export to import
-│   ├── code/                          the four Code nodes (JavaScript)
-│   ├── build_workflow.py              builds the workflow JSON from code/
-│   └── tests/
 └── docs/                              deliverable documents only
     ├── design-note.md                 Task 1: why an agent, where the loop runs, how approval is enforced
     ├── reference-prompt-traces.md     Task 1: R1 to R4 and step-limit traces (+ UI screenshots)
